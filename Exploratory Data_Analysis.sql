@@ -1,7 +1,7 @@
 
 -- Exploratory Data Analysis Project.--
 
--- Here we are jsut going to explore the data and find trends or patterns or anything interesting like outliers.
+-- Here we are just going to explore the data and find trends or patterns or anything interesting like outliers.
 
 SELECT * 
 FROM  layoffs_staging2;
